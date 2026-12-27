@@ -27,3 +27,7 @@ Arch and init system are detected (override with `--arch amd64|arm64`, `--init o
 ## The GitHub copy
 
 One release per list, tag `<arch>-<init>` (for example `amd64-openrc`). File names are flat: `/` becomes `__` and `+` becomes `_plus_`. `Packages` (the index, signed by the same key, `Packages.asc`) is uploaded last, so it never names a missing file. GitHub has no IPv6: an IPv6-only machine needs NAT64/DNS64 to use this copy; the main address works over IPv6.
+
+## Packages that are not here
+
+GitHub allows under 2 GiB per release file. A package of 2 GiB or more (today: `sci-misc/comfyui`, 3.5 GiB, in the amd64/openrc list) is left out of this copy on purpose. It is available only from https://binhost.errant.solutions; if that address is blocked, Portage builds it from source.
